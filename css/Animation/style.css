@@ -1,0 +1,30 @@
+.cointener{
+    background-color: blueviolet;
+    width: 500px;
+    height: 250px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 10px solid wheat;
+    border-top: 10px solid black;
+    border-radius: 50%;
+    animation: myAnimation 1s ease-in 1mS infinite normal;
+}
+
+@keyframes myAnimation{
+
+    from{
+        transform: rotate(90deg);
+
+    }
+
+    to{
+        transform: rotate(360deg);
+    }
+
+}

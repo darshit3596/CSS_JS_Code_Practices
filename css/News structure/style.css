@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header img{
+   margin-top: 20px;
+   margin-left: 450px;
+}
+.nav{
+    height: 30PX;
+    width: 100vw;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+/* statr home  */
+#home{
+    height:720px;
+    width: 100%;
+    background-color: rgb(235, 235, 210);
+}
+
+.container-home{
+    height: 350px;
+    width: 432px;
+    border: 2px solid black;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+.container-home1{
+    height: 702px;
+    width: 650px;
+    border: 2px solid black;
+    position: absolute;
+    top: 135px;
+    left: 500px;
+}
+
+.container-home2{
+    height: 250px;
+    width: 350px;
+    border: 2px solid black;
+    position: absolute;
+    top: 135px;
+    right: 0px;
+}
+
+.container-home3{
+    height: 270px;
+    width: 350px;
+    border: 2px solid black;
+    position: absolute;
+    top: 394px;
+    right: 0px;
+}
+
+.container-home4{
+    height: 150px;
+    width: 350px;
+    border: 2px solid black;
+    position: absolute;
+    top: 680px;
+    right: 0px;
+    overflow: hidden;
+}
+.container-home4 .img{
+    position: relative;
+    left: 0px;
+}
+.container-home4 .text{
+    position: relative;
+    left: 0px;
+    
+}

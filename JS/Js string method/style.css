@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+li {
+  list-style-type: none;
+  display: inline;
+  margin: 20px;
+}
+nav {
+  background-color: black;
+  color: aliceblue;
+}
+a{
+    text-decoration: none;
+    touch-action: ;
+}

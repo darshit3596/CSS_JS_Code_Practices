@@ -1,0 +1,19 @@
+.cointener{
+    background-color: blueviolet;
+    width: 500px;
+    height: 250px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box:hover{
+    background-color: chartreuse;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    transition: all 1s ease-in 1ms;
+}

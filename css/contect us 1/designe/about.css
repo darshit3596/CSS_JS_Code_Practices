@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.conintainr{
+    display: flex;
+    justify-content:  space-evenly;
+    margin-top: 15px;
+
+}
+.box1{
+    border:2px  solid   black;
+    padding: 2px;
+
+}
+
+.box2{
+    border:2px  solid   black;
+    padding: 3px;
+}
+
+.box1 img{
+    width: 250px;
+}
+.box2 img{
+    width: 250px;
+}
